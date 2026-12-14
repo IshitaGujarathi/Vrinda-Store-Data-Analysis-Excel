@@ -94,7 +94,7 @@ Used the **Report Connections** feature to connect multiple PivotTables with the
 
 # 📊 Dashboard Preview
 
-![Vrinda Stores Annual Report Dashboard](Screenshots/DashBoard Report.png)
+![Vrinda Stores Dashboard](Screenshots/DashBoard%20Report.png)
 
 *Interactive Excel dashboard showing sales performance, customer demographics, order status, state-wise sales, and sales channel distribution.*
 
@@ -363,6 +363,8 @@ Aspiring Data Analyst | Excel | SQL | Data Analytics
 **LinkedIn:** [https://www.linkedin.com/in/ishita-gujarathi-370186302/]
 
 ---
-#   V r i n d a - S t o r e - D a t a - A n a l y s i s - E x c e l  
- #   V r i n d a - S t o r e - D a t a - A n a l y s i s - E x c e l  
+#   V r i n d a - S t o r e - D a t a - A n a l y s i s - E x c e l 
+ 
+ #   V r i n d a - S t o r e - D a t a - A n a l y s i s - E x c e l 
+ 
  
